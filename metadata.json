@@ -1,0 +1,8 @@
+{
+  "name": "SnapFix",
+  "description": "Mobile-first campus issue reporter with photo compression, AI triage, community voting, and staff fix verification.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
