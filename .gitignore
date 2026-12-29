@@ -8,16 +8,22 @@ dist/
 build/
 .vercel/
 
-# Environment & secrets
+# Environment & secrets (never commit real keys or passcodes)
 .env
-.env.local
-.env.*.local
+.env.*
 !.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*credentials*.json
 
 # Logs
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+firebase-debug.log*
 *.log
 
 # OS / Editor
